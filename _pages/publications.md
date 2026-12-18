@@ -5,10 +5,6 @@ permalink: /publications/
 author_profile: false
 ---
 
-代表性学术成果按出版状态整理。英文论文保留原始题名，中文论文附英文主题译名以便阅读。作者标注以可核实的出版记录为准。下列清单为代表作，并非完整成果目录。
-
-Selected academic publications are organized by publication status. Original article titles and bibliographic details are retained. English translations of Chinese titles are provided for reference. This is a selected rather than exhaustive list.
-
 ## 正式刊出或已分配卷期 / Published with final bibliographic details
 
 ### 2026
