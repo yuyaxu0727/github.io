@@ -19,7 +19,7 @@ author_profile: false
 
    
 
-- 孟宝印、韩湘伟、范宝薇、仡亘朱乐、包文霞、**于亚旭**（2026）。自我价值感与创造性的关系：成就动机与积极应对方式的链式中介作用。《校园心理》，24(1)，33–39。通讯作者 / Corresponding author (according to the author’s research records). [期刊目录 / Journal contents](https://www.yxxl.cbpt.cnki.net/WKB3/WebPublication/wkTextContent.aspx?colType=3) · DOI（据本人科研记录，尚未独立解析）: 10.19521/j.cnki.1673-1662.2026.01.005
+- 孟宝印、韩湘伟、范宝薇、仡亘朱乐、包文霞、**于亚旭**（2026）。自我价值感与创造性的关系：成就动机与积极应对方式的链式中介作用。《校园心理》，24(1)，33–39。通讯作者 / Corresponding author (according to the author’s research records). [期刊目录 / Journal contents](https://www.yxxl.cbpt.cnki.net/WKB3/WebPublication/wkTextContent.aspx?colType=3) · DOI: 10.19521/j.cnki.1673-1662.2026.01.005
 
    
 
